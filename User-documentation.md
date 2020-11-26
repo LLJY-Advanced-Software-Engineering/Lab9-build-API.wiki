@@ -4,7 +4,7 @@ Welcome to the Lab9-build-API wiki! Team 7: Xinmeng Yuan (110009067) Ruiting Liu
 
 2.Then you can choose the “Weather” button, and 6 cities of Canada weather information will be shown. There are current time temperature, 3 days weather and wind speed in this page. Some weather icons can help people to distinguish the difference of each place. (Clink Weather button)
 
-3.After choosing a place, such as Windsor. There is 7 days weather of Windsor on the other web page, so users can review more Windsor weather information at that page. Meanwhile, other detailed information is also provided, such as visibility distance, barometric pressure, humidity and so on.
+3.After choosing a place, such as Windsor. There is 7 days weather of Windsor on the other web page, so users can review more Windsor weather information on that page. Meanwhile, other detailed information is also provided, such as visibility distance, barometric pressure, humidity and so on.
 
 4.Clinking the “Map” button, the page will show the map of Ontario.
 
