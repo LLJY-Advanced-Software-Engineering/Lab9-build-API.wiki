@@ -6,12 +6,14 @@ Welcome to the Lab9-build-API wiki! Team 7: Xinmeng Yuan (110009067) Ruiting Liu
 
 3.After choosing a place, such as Windsor. There is 7 days weather of Windsor on the other web page, so users can review more Windsor weather information on that page. Meanwhile, other detailed information is also provided, such as visibility distance, barometric pressure, humidity and so on.
 
-4.Clinking the “Map” button, the page will show the map of Ontario.
+4.Enter a city into the search bar, and click the submit button(for example enter Windsor), it will show the temperature and the weather in the text box under the search bar.
 
-5.This map can be zoom any location of Ontario, so it is easy to see some important locations, such as malls, airports and every road.
+5.Clinking the “Map” button, the page will show the map of Ontario.
 
-6.The university can saw on the map and some detailed streets around the university.
+6.This map can be zoom any location of Ontario, so it is easy to see some important locations, such as malls, airports and every road.
 
-7.After clinking the “More” button, you can access our code file, read me documents and some information about our website.
+7.The university can saw on the map and some detailed streets around the university.
 
-8.Then you can review our Github website.
+8.After clinking the “More” button, you can access our code file, read me documents and some information about our website.
+
+9.Then you can review our Github website.
