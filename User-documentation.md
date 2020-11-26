@@ -1,4 +1,4 @@
-Welcome to the Lab9-build-API wiki! Team 7: Xinmeng Yuan (110009067) Ruiting Liu (110021107) Xinyu Ji (105218715) Mengyao Liao (110056231)
+Welcome to the Lab9-build-API wiki! Team 7: Xinmeng Yuan  Ruiting Liu Xinyu Ji  Mengyao Liao 
 
 1.Open a browser, and enter the website link: http://lab9.ji11p.myweb.cs.uwindsor.ca/, then you will access the first page of the website. Users can check the weather, the Ontario map and More information on this website.
 
