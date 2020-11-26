@@ -2,7 +2,7 @@ Welcome to the Lab9-build-API wiki!
 
 Web documentation:
 
-https://github.com/LLJY-Advanced-Software-Engineering/Lab9-build-API
+https://github.com/LLJY-Advanced-Software-Engineering/Lab9-build-API/wiki/Web-documentation
 
 User documentation:
 
