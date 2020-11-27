@@ -3,6 +3,8 @@ Xinmeng Yuan
 Ruiting Liu 
 Xinyu Ji 
 Mengyao Liao 
+
+
 The propose of this website:
 1. Provide a website for users to check wether and map.
 2. 6 areas of Canada are provided to check the weather.
