@@ -1,8 +1,8 @@
 Team 7:
-Xinmeng Yuan (110009067)
-Ruiting Liu (110021107)
-Xinyu Ji (105218715)
-Mengyao Liao (110056231)
+Xinmeng Yuan 
+Ruiting Liu 
+Xinyu Ji 
+Mengyao Liao 
 The propose of this website:
 1. Provide a website for users to check wether and map.
 2. 6 areas of Canada are provided to check the weather.
